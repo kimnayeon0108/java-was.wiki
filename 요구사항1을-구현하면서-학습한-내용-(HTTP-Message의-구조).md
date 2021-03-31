@@ -3,12 +3,9 @@ HTTP request 메시지를 읽고 request target에 있는 url을 읽어서 index
 ### HTTP Request Message의 구조
 
 1. start line (request line)
-
-HTTP 메서드(GET, PUT 등) 서버가 수행해야할 동작
-
-request target : 주로 URL
-
-HTTP 버전
+  HTTP 메서드(GET, PUT 등) 서버가 수행해야할 동작
+  request target : 주로 URL
+  HTTP 버전
 
 2. headers
 request에 대한 메타 정보를 담고 있으며, key:value 값으로 이루어짐
