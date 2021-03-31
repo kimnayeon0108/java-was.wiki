@@ -26,7 +26,7 @@ HTTP request 메시지를 읽고 request target에 있는 url을 읽어서 index
   status text : 응답 상태의 설명   
 
 2. headers    
-  response에서만 사용되는 hear 값이 있다.  
+  response에서만 사용되는 hedear 값이 있다.  
 
 3. empty line
 
