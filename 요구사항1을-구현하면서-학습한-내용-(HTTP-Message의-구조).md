@@ -35,6 +35,8 @@ HTTP request 메시지를 읽고 request target에 있는 url을 읽어서 index
     
     
    
-    
+
+  
+      
 참고자료 : https://developer.mozilla.org/ko/docs/Web/HTTP/Messages  
 https://velog.io/@rosewwross/Http-and-Request-and-Response-hok6exbnfb  
